@@ -3,7 +3,7 @@
 <text x="24" y="40" font-size="18" font-weight="600" fill="#005967">Risco de desligamento</text>
 <text x="24" y="70" font-size="14" fill="#57606a">Quem tem mais chance de sair nos próximos</text><text x="24" y="90" font-size="14" fill="#57606a">12 meses e onde agir primeiro.</text>
 <text x="24" y="150" font-size="32" font-weight="700" fill="#1f2328">51%</text>
-<text x="91" y="148" font-size="14" fill="#57606a">das saídas em 20% das pessoas</text>
+<text x="111" y="148" font-size="14" fill="#57606a">das saídas em 20% das pessoas</text>
 <line x1="24" y1="174" x2="396" y2="174" stroke="#d0d7de"/>
 <text x="24" y="199" font-size="13" fill="#57606a">Python · SQL · scikit-learn · Jupyter</text>
 </svg>

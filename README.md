@@ -1,16 +1,29 @@
-# Amanda Gomes
+# Olá, eu sou a Amanda Gomes 👋
 
-**Análise de dados · People Analytics · Indicadores de negócio**
+**Análise de dados · People Analytics · Apoio à decisão**
 
-[![GitHub](https://img.shields.io/badge/Projetos-005967?style=flat-square&logo=github&logoColor=white)](https://github.com/amandagomesdasilva95-hub?tab=repositories)
+Sou analista de dados com experiência em People Analytics. Uso dados de Gente e Gestão para mostrar à liderança onde agir primeiro: onde a empresa perde pessoas, em que momento e com qual impacto.
 
-Sou analista de dados com experiência em People Analytics. Transformo regras de negócio de Gente e Gestão em indicadores que apoiam decisões. Meus projetos cobrem o caminho completo: tratamento da base, regras de cálculo, testes de qualidade e recomendação para a liderança.
+<div align="center">
 
-## Projetos públicos
+[![GitHub](https://img.shields.io/badge/GitHub-005967?style=flat-square&logo=github&logoColor=white)](https://github.com/amandagomesdasilva95-hub?tab=repositories)
 
-- **Risco de desligamento.** Aponta quem tem mais chance de sair nos próximos 12 meses e onde agir primeiro. Análise completa em Python e SQL, com modelo preditivo, verificação de equidade e cálculo de retorno. [Ver o projeto](https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/02-risco-de-desligamento)
-- **Headcount e turnover em SQL.** Mostra onde uma empresa perde gente e em que momento, da base bruta até o indicador. Inclui regras de cálculo, 6 testes de qualidade e limitações. [Ver o código](https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/01-headcount-turnover)
+</div>
 
-Todos os projetos usam dados simulados, sem informações de empresas ou pessoas reais.
+## 📁 Projetos
 
-**Quer experimentar?** O projeto de turnover roda no seu computador, sem servidor nem cadastro. [Ver o passo a passo](https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/01-headcount-turnover#como-executar)
+<p align="center">
+  <a href="https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/02-risco-de-desligamento"><img width="48%" src="imagens/risco-de-desligamento.svg" alt="Risco de desligamento: quem tem mais chance de sair nos próximos 12 meses e onde agir primeiro. 51% das saídas em 20% das pessoas."></a>
+  <a href="https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/01-headcount-turnover"><img width="48%" src="imagens/headcount-turnover.svg" alt="Headcount e turnover: onde a empresa perde gente e em que momento. 44% dos novos de Vendas saem no primeiro ano."></a>
+</p>
+
+Clique em um cartão para abrir o projeto. Todos usam dados simulados, sem informações de empresas ou pessoas reais.
+
+## 🛠️ Tecnologias usadas nos projetos
+
+![SQL](https://img.shields.io/badge/SQL-005967?style=flat-square)
+![Python](https://img.shields.io/badge/Python-005967?style=flat-square&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-005967?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-005967?style=flat-square&logo=scikitlearn&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-005967?style=flat-square&logo=duckdb&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-005967?style=flat-square&logo=jupyter&logoColor=white)

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220" role="img" aria-label="Headcount e turnover. Onde a empresa perde gente e em que momento, da base bruta ao indicador. 44% dos novos de Vendas saem no 1º ano" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect x="0.5" y="0.5" width="419" height="219" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#005967">Headcount e turnover</text>
+<text x="24" y="70" font-size="14" fill="#57606a">Onde a empresa perde gente e em que</text><text x="24" y="90" font-size="14" fill="#57606a">momento, da base bruta ao indicador.</text>
+<text x="24" y="150" font-size="32" font-weight="700" fill="#1f2328">44%</text>
+<text x="91" y="148" font-size="14" fill="#57606a">dos novos de Vendas saem no 1º ano</text>
+<line x1="24" y1="174" x2="396" y2="174" stroke="#d0d7de"/>
+<text x="24" y="199" font-size="13" fill="#57606a">SQL · Python · DuckDB</text>
+</svg>

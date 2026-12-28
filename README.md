@@ -13,15 +13,17 @@ Sou analista de dados com experiência em People Analytics. Uso dados de Gente e
 ## 📁 Projetos
 
 <p align="center">
-  <a href="https://amandagomesdasilva95-hub.github.io/people-analytics/ciclo/"><img width="48%" src="imagens/ciclo-do-servidor-federal.svg" alt="Ciclo do servidor federal: painel com dados abertos do governo, do headcount ao turnover e clima. 65% das saídas são aposentadorias."></a>
-  <a href="https://amandagomesdasilva95-hub.github.io/people-analytics/"><img width="48%" src="imagens/painel-gente-e-gestao.svg" alt="Painel de Gente e Gestão: painel interativo de headcount, turnover, custos e engajamento. Custo 2,3% acima do orçado em 2025."></a>
-  <a href="https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/02-risco-de-desligamento"><img width="48%" src="imagens/risco-de-desligamento.svg" alt="Risco de desligamento: quem tem mais chance de sair nos próximos 12 meses e onde agir primeiro. 51% das saídas em 20% das pessoas."></a>
-  <a href="https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/01-headcount-turnover"><img width="48%" src="imagens/headcount-turnover.svg" alt="Headcount e turnover: onde a empresa perde gente e em que momento. 44% dos novos de Vendas saem no primeiro ano."></a>
+  <a href="https://amandagomesdasilva95-hub.github.io/people-analytics/salarios/"><img width="48%" src="imagens/transparencia-salarial.svg" alt="Transparência salarial: mulheres recebem 78,3% da remuneração média dos homens."></a>
+  <a href="https://amandagomesdasilva95-hub.github.io/people-analytics/movimentacao/"><img width="48%" src="imagens/movimentacao-de-pessoas.svg" alt="Movimentação de pessoas no governo federal: 65% das saídas são aposentadorias."></a>
+  <a href="https://amandagomesdasilva95-hub.github.io/people-analytics/clima/"><img width="48%" src="imagens/clima-e-desenvolvimento.svg" alt="Clima e desenvolvimento no governo federal: 42% recebem treinamento suficiente."></a>
+  <a href="https://amandagomesdasilva95-hub.github.io/people-analytics/gestao/"><img width="48%" src="imagens/painel-gente-e-gestao.svg" alt="Gente e Gestão: custo 2,3% acima do orçado em 2025, dados simulados."></a>
+  <a href="https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/02-risco-de-desligamento"><img width="48%" src="imagens/risco-de-desligamento.svg" alt="Risco de desligamento: 51% das saídas em 20% das pessoas, dados simulados."></a>
+  <a href="https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/01-headcount-turnover"><img width="48%" src="imagens/headcount-turnover.svg" alt="Headcount e turnover: 44% dos novos de Vendas saem no primeiro ano, dados simulados."></a>
 </p>
 
-**Painéis interativos:** [Ciclo do servidor federal](https://amandagomesdasilva95-hub.github.io/people-analytics/ciclo/) · [Gente e Gestão](https://amandagomesdasilva95-hub.github.io/people-analytics/)
+**[Abrir todos os painéis](https://amandagomesdasilva95-hub.github.io/people-analytics/)**
 
-Clique em um cartão para abrir o projeto. O ciclo do servidor federal usa dados abertos do governo; os demais usam dados simulados.
+Clique em um cartão para abrir o projeto. Transparência salarial, movimentação e clima usam dados oficiais do governo; os demais usam dados simulados.
 
 ## 🛠️ Tecnologias usadas nos projetos
 

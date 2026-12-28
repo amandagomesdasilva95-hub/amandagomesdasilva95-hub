@@ -1,12 +1,12 @@
-# Olá, eu sou a Amanda Gomes 👋
+<img src="imagens/faixa-perfil.png" width="100%" alt="Amanda Gomes. People Analytics, dados e apoio à decisão.">
 
-**Análise de dados · People Analytics · Apoio à decisão**
+# Olá, eu sou a Amanda Gomes 👋
 
 Sou analista de dados com experiência em People Analytics. Uso dados de Gente e Gestão para mostrar à liderança onde agir primeiro: onde a empresa perde pessoas, em que momento e com qual impacto.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-005967?style=flat-square&logo=github&logoColor=white)](https://github.com/amandagomesdasilva95-hub?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-5B2FD0?style=flat-square&logo=github&logoColor=white)](https://github.com/amandagomesdasilva95-hub?tab=repositories)
 
 </div>
 
@@ -25,10 +25,10 @@ Clique em um cartão para abrir o projeto. O ciclo do servidor federal usa dados
 
 ## 🛠️ Tecnologias usadas nos projetos
 
-![SQL](https://img.shields.io/badge/SQL-005967?style=flat-square)
-![Python](https://img.shields.io/badge/Python-005967?style=flat-square&logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-005967?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-005967?style=flat-square&logo=scikitlearn&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-005967?style=flat-square&logo=duckdb&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-005967?style=flat-square&logo=javascript&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-005967?style=flat-square&logo=jupyter&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-5B2FD0?style=flat-square)
+![Python](https://img.shields.io/badge/Python-5B2FD0?style=flat-square&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-5B2FD0?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-5B2FD0?style=flat-square&logo=scikitlearn&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-5B2FD0?style=flat-square&logo=duckdb&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-5B2FD0?style=flat-square&logo=javascript&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-5B2FD0?style=flat-square&logo=jupyter&logoColor=white)

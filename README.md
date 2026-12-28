@@ -8,6 +8,7 @@ Sou analista de dados com experiência em People Analytics. Transformo regras de
 
 ## Projetos públicos
 
+- **Risco de desligamento.** Aponta quem tem mais chance de sair nos próximos 12 meses e onde agir primeiro. Análise completa em Python e SQL, com modelo preditivo, verificação de equidade e cálculo de retorno. [Ver o projeto](https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/02-risco-de-desligamento)
 - **Headcount e turnover em SQL.** Mostra onde uma empresa perde gente e em que momento, da base bruta até o indicador. Inclui regras de cálculo, 6 testes de qualidade e limitações. [Ver o código](https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/01-headcount-turnover)
 
 Todos os projetos usam dados simulados, sem informações de empresas ou pessoas reais.

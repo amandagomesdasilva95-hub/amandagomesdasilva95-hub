@@ -1,10 +1,10 @@
 # Amanda Gomes
 
-**People Analytics · Análise de dados · Em formação para engenharia de dados**
+**Análise de dados · People Analytics · Indicadores de negócio**
 
 [![GitHub](https://img.shields.io/badge/Projetos-005967?style=flat-square&logo=github&logoColor=white)](https://github.com/amandagomesdasilva95-hub?tab=repositories)
 
-Sou analista de dados e venho de People Analytics. Transformo regras de negócio de Gente e Gestão em indicadores que apoiam decisões. Hoje estudo SQL e modelagem de dados, a caminho da engenharia de dados.
+Sou analista de dados com experiência em People Analytics. Transformo regras de negócio de Gente e Gestão em indicadores que apoiam decisões. Meus projetos cobrem o caminho completo: tratamento da base, regras de cálculo, testes de qualidade e recomendação para a liderança.
 
 ## Projetos públicos
 

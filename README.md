@@ -13,9 +13,12 @@ Sou analista de dados com experiência em People Analytics. Uso dados de Gente e
 ## 📁 Projetos
 
 <p align="center">
+  <a href="https://amandagomesdasilva95-hub.github.io/people-analytics/"><img width="48%" src="imagens/painel-gente-e-gestao.svg" alt="Painel de Gente e Gestão: painel interativo de headcount, turnover, custos e engajamento. Custo 2,3% acima do orçado em 2025."></a>
   <a href="https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/02-risco-de-desligamento"><img width="48%" src="imagens/risco-de-desligamento.svg" alt="Risco de desligamento: quem tem mais chance de sair nos próximos 12 meses e onde agir primeiro. 51% das saídas em 20% das pessoas."></a>
   <a href="https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/01-headcount-turnover"><img width="48%" src="imagens/headcount-turnover.svg" alt="Headcount e turnover: onde a empresa perde gente e em que momento. 44% dos novos de Vendas saem no primeiro ano."></a>
 </p>
+
+**[Abrir o painel interativo](https://amandagomesdasilva95-hub.github.io/people-analytics/)**
 
 Clique em um cartão para abrir o projeto. Todos usam dados simulados, sem informações de empresas ou pessoas reais.
 
@@ -26,4 +29,5 @@ Clique em um cartão para abrir o projeto. Todos usam dados simulados, sem infor
 ![pandas](https://img.shields.io/badge/pandas-005967?style=flat-square&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-005967?style=flat-square&logo=scikitlearn&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-005967?style=flat-square&logo=duckdb&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-005967?style=flat-square&logo=javascript&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-005967?style=flat-square&logo=jupyter&logoColor=white)

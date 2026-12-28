@@ -1,16 +1,15 @@
-## Hi there 👋
+# Amanda Gomes
 
-<!--
-**amandagomesdasilva95-hub/amandagomesdasilva95-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**People Analytics · Análise de dados · Em formação para engenharia de dados**
 
-Here are some ideas to get you started:
+[![GitHub](https://img.shields.io/badge/Projetos-005967?style=flat-square&logo=github&logoColor=white)](https://github.com/amandagomesdasilva95-hub?tab=repositories)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou analista de dados e venho de People Analytics. Transformo regras de negócio de Gente e Gestão em indicadores que apoiam decisões. Hoje estudo SQL e modelagem de dados, a caminho da engenharia de dados.
+
+## Projetos públicos
+
+- **Headcount e turnover em SQL.** Mostra onde uma empresa perde gente e em que momento, da base bruta até o indicador. Inclui regras de cálculo, 6 testes de qualidade e limitações. [Ver o código](https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/01-headcount-turnover)
+
+Todos os projetos usam dados simulados, sem informações de empresas ou pessoas reais.
+
+**Quer experimentar?** O projeto de turnover roda no seu computador, sem servidor nem cadastro. [Ver o passo a passo](https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/01-headcount-turnover#como-executar)

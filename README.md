@@ -15,9 +15,11 @@ Nos projetos abaixo, cuido do caminho completo: coleta, tratamento, modelagem em
 ## 📁 Projetos
 
 <p align="center">
+  <a href="https://github.com/amandagomesdasilva95-hub/pipeline-vendas"><img width="48%" src="imagens/pipeline-de-vendas.svg" alt="Pipeline de vendas: carga diária automática com PySpark e Delta Lake. Recalcula 8 de 181 dias por carga, dados simulados."></a>
   <a href="https://amandagomesdasilva95-hub.github.io/people-analytics/salarios/"><img width="48%" src="imagens/transparencia-salarial.svg" alt="Transparência salarial: mulheres recebem 78,3% da remuneração média dos homens."></a>
   <a href="https://amandagomesdasilva95-hub.github.io/people-analytics/movimentacao/"><img width="48%" src="imagens/movimentacao-de-pessoas.svg" alt="Movimentação de pessoas no governo federal: 65% das saídas são aposentadorias."></a>
   <a href="https://amandagomesdasilva95-hub.github.io/people-analytics/clima/"><img width="48%" src="imagens/clima-e-desenvolvimento.svg" alt="Clima e desenvolvimento no governo federal: 42% recebem treinamento suficiente."></a>
+  <a href="https://amandagomesdasilva95-hub.github.io/people-analytics/atracao/"><img width="48%" src="imagens/atracao-e-selecao.svg" alt="Atração e seleção: o concurso nacional teve 209 inscritos por vaga."></a>
   <a href="https://amandagomesdasilva95-hub.github.io/people-analytics/gestao/"><img width="48%" src="imagens/painel-gente-e-gestao.svg" alt="Gente e Gestão: custo 2,3% acima do orçado em 2025, dados simulados."></a>
   <a href="https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/02-risco-de-desligamento"><img width="48%" src="imagens/risco-de-desligamento.svg" alt="Risco de desligamento: 51% das saídas em 20% das pessoas, dados simulados."></a>
   <a href="https://github.com/amandagomesdasilva95-hub/people-analytics/tree/main/01-headcount-turnover"><img width="48%" src="imagens/headcount-turnover.svg" alt="Headcount e turnover: 44% dos novos de Vendas saem no primeiro ano, dados simulados."></a>
@@ -25,15 +27,18 @@ Nos projetos abaixo, cuido do caminho completo: coleta, tratamento, modelagem em
 
 **[Abrir todos os painéis](https://amandagomesdasilva95-hub.github.io/people-analytics/)**
 
-Clique em um cartão para abrir o projeto. Transparência salarial, movimentação e clima usam dados oficiais do governo; os demais usam dados simulados.
+Clique em um cartão para abrir o projeto. Transparência salarial, movimentação, clima e atração usam dados oficiais do governo; os demais usam dados simulados.
 
 ## 🛠️ Tecnologias usadas nos projetos
 
 ![SQL](https://img.shields.io/badge/SQL-5B2FD0?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-5B2FD0?style=flat-square&logo=python&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-5B2FD0?style=flat-square&logo=apachespark&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-5B2FD0?style=flat-square)
 ![pandas](https://img.shields.io/badge/pandas-5B2FD0?style=flat-square&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-5B2FD0?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-5B2FD0?style=flat-square)
 ![DuckDB](https://img.shields.io/badge/DuckDB-5B2FD0?style=flat-square&logo=duckdb&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-5B2FD0?style=flat-square&logo=javascript&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-5B2FD0?style=flat-square&logo=githubactions&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-5B2FD0?style=flat-square&logo=jupyter&logoColor=white)

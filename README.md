@@ -1,10 +1,10 @@
-<img src="imagens/faixa-analista-de-dados.png" width="100%" alt="Amanda Gomes. Analista de Dados, indicadores e apoio à decisão.">
+<img src="imagens/faixa-engenharia-de-dados.png" width="100%" alt="Amanda Gomes. Analista de Dados, engenharia de dados e analytics.">
 
 # Olá, eu sou a Amanda Gomes 👋
 
-Sou analista de dados. Transformo regras de negócio em indicadores, painéis e análises que mostram à liderança o que está acontecendo, por quê e onde agir primeiro.
+Sou analista de dados, com atuação em engenharia de dados. Transformo dados brutos e regras de negócio em tabelas confiáveis, prontas para indicadores, painéis e decisões.
 
-Trabalho do dado bruto à recomendação: tratamento, modelagem, regras de cálculo, testes e visualização.
+Nos projetos abaixo, cuido do caminho completo: coleta, tratamento, modelagem em camadas (bronze, silver e gold), testes de qualidade e visualização.
 
 <div align="center">
 

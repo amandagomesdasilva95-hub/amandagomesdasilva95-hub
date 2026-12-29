@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220" role="img" aria-label="Saúde mental e trabalho. Estudo de caso de RH com dados do INSS: quem se afasta, quanto custa e o que fazer. 13 mi de afastamentos analisados" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect x="0.5" y="0.5" width="419" height="219" rx="12" fill="#ffffff" stroke="#c9c6d6"/>
+<text x="24" y="40" font-size="18" font-weight="600" fill="#5b2fd0">Saúde mental e trabalho</text>
+<text x="24" y="70" font-size="14" fill="#5e5a70">Estudo de caso de RH com dados do INSS:</text><text x="24" y="90" font-size="14" fill="#5e5a70">quem se afasta, quanto custa e o que fazer.</text>
+<text x="24" y="150" font-size="32" font-weight="700" fill="#1c1830">13 mi</text>
+<text x="149" y="148" font-size="14" fill="#5e5a70">de afastamentos analisados</text>
+<line x1="24" y1="174" x2="396" y2="174" stroke="#c9c6d6"/>
+<text x="24" y="199" font-size="13" fill="#5e5a70">Python · SQL · DuckDB · JavaScript</text>
+</svg>

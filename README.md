@@ -1,4 +1,4 @@
-<img src="imagens/faixa-perfil.png" width="100%" alt="Amanda Gomes. Analista de Dados, indicadores e apoio à decisão.">
+<img src="imagens/faixa-analista-de-dados.png" width="100%" alt="Amanda Gomes. Analista de Dados, indicadores e apoio à decisão.">
 
 # Olá, eu sou a Amanda Gomes 👋
 

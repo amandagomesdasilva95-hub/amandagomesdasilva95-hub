@@ -1,8 +1,10 @@
-<img src="imagens/faixa-perfil.png" width="100%" alt="Amanda Gomes. People Analytics, dados e apoio à decisão.">
+<img src="imagens/faixa-perfil.png" width="100%" alt="Amanda Gomes. Analista de Dados, indicadores e apoio à decisão.">
 
 # Olá, eu sou a Amanda Gomes 👋
 
-Sou analista de dados com experiência em People Analytics. Uso dados de Gente e Gestão para mostrar à liderança onde agir primeiro: onde a empresa perde pessoas, em que momento e com qual impacto.
+Sou analista de dados. Transformo regras de negócio em indicadores, painéis e análises que mostram à liderança o que está acontecendo, por quê e onde agir primeiro.
+
+Trabalho do dado bruto à recomendação: tratamento, modelagem, regras de cálculo, testes e visualização.
 
 <div align="center">
 

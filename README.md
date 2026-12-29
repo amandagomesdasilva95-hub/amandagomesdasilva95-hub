@@ -33,6 +33,7 @@ Clique em um cartão para abrir o projeto. Transparência salarial, movimentaç�
 ![Python](https://img.shields.io/badge/Python-5B2FD0?style=flat-square&logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-5B2FD0?style=flat-square&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-5B2FD0?style=flat-square&logo=scikitlearn&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-5B2FD0?style=flat-square)
 ![DuckDB](https://img.shields.io/badge/DuckDB-5B2FD0?style=flat-square&logo=duckdb&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-5B2FD0?style=flat-square&logo=javascript&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-5B2FD0?style=flat-square&logo=jupyter&logoColor=white)

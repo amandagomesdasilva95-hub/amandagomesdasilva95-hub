@@ -15,6 +15,7 @@ Nos projetos abaixo, cuido do caminho completo: coleta, tratamento, modelagem em
 ## 📁 Projetos
 
 <p align="center">
+  <a href="https://amandagomesdasilva95-hub.github.io/compras-publicas/"><img width="48%" src="imagens/compras-publicas.svg" alt="Compras públicas: dados reais do governo a cada 6 horas. 495 compras em dobro encontradas."></a>
   <a href="https://amandagomesdasilva95-hub.github.io/pipeline-vendas/"><img width="48%" src="imagens/pipeline-de-vendas.svg" alt="Pipeline de vendas: carga diária automática com PySpark e Delta Lake. Recalcula 8 de 181 dias por carga, dados simulados."></a>
   <a href="https://amandagomesdasilva95-hub.github.io/people-analytics/salarios/"><img width="48%" src="imagens/transparencia-salarial.svg" alt="Transparência salarial: mulheres recebem 78,3% da remuneração média dos homens."></a>
   <a href="https://amandagomesdasilva95-hub.github.io/people-analytics/movimentacao/"><img width="48%" src="imagens/movimentacao-de-pessoas.svg" alt="Movimentação de pessoas no governo federal: 65% das saídas são aposentadorias."></a>
@@ -27,7 +28,7 @@ Nos projetos abaixo, cuido do caminho completo: coleta, tratamento, modelagem em
 
 **[Abrir todos os painéis](https://amandagomesdasilva95-hub.github.io/people-analytics/)**
 
-Clique em um cartão para abrir o projeto. O código do pipeline está em [pipeline-vendas](https://github.com/amandagomesdasilva95-hub/pipeline-vendas). Transparência salarial, movimentação, clima e atração usam dados oficiais do governo; os demais usam dados simulados.
+Clique em um cartão para abrir o projeto. Código dos pipelines: [compras-publicas](https://github.com/amandagomesdasilva95-hub/compras-publicas) e [pipeline-vendas](https://github.com/amandagomesdasilva95-hub/pipeline-vendas). Compras públicas, transparência salarial, movimentação, clima e atração usam dados oficiais do governo; os demais usam dados simulados.
 
 ## 🛠️ Tecnologias usadas nos projetos
 
